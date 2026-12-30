@@ -1,0 +1,10 @@
+{
+    "KPackageStructure": "KWin/Decoration",
+    "KPlugin": {
+        "Id": "kwin4_decoration_qml_retroriscos",
+        "Name": "Retro-RISC OS",
+        "Description": "Nach KDE 2 und kdeartwork, KWin-Client RISC OS von Rik Hemsley, passend zu Retrosymbole",
+        "Version": "0.1",
+        "License": "GPL-2.0-or-later"
+    }
+}

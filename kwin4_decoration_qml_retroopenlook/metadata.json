@@ -1,0 +1,10 @@
+{
+    "KPackageStructure": "KWin/Decoration",
+    "KPlugin": {
+        "Id": "kwin4_decoration_qml_retroopenlook",
+        "Name": "Retro-OpenLook",
+        "Description": "Nach kdeartwork, KWin-Client OpenLook nach Sun, passend zu Retrosymbole",
+        "Version": "0.1",
+        "License": "GPL-2.0-or-later"
+    }
+}

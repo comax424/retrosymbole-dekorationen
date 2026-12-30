@@ -1,0 +1,7 @@
+__pycache__/
+*.bak-*
+/sicherung/
+/entwurf.py
+/bilder/*
+!/bilder/alle-zehn-echt.png
+!/bilder/b2-reiterverbund.png

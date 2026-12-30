@@ -1,0 +1,10 @@
+{
+    "KPackageStructure": "KWin/Decoration",
+    "KPlugin": {
+        "Id": "kwin4_decoration_qml_retrob2",
+        "Name": "Retro-B II",
+        "Description": "Nach KDE 2 und 3, KWin-Client B II, passend zu Retrosymbole",
+        "Version": "0.1",
+        "License": "GPL-2.0-or-later"
+    }
+}

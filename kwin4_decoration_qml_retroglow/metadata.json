@@ -1,0 +1,10 @@
+{
+    "KPackageStructure": "KWin/Decoration",
+    "KPlugin": {
+        "Id": "kwin4_decoration_qml_retroglow",
+        "Name": "Retro-Glow",
+        "Description": "Nach kdeartwork, KWin-Client Glow von Henning Burchardt, passend zu Retrosymbole",
+        "Version": "0.1",
+        "License": "GPL-2.0-or-later"
+    }
+}

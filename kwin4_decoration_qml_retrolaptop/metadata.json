@@ -1,0 +1,10 @@
+{
+    "KPackageStructure": "KWin/Decoration",
+    "KPlugin": {
+        "Id": "kwin4_decoration_qml_retrolaptop",
+        "Name": "Retro-Laptop",
+        "Description": "Nach KDE 2 und 3, KWin-Client Laptop, passend zu Retrosymbole",
+        "Version": "0.1",
+        "License": "GPL-2.0-or-later"
+    }
+}

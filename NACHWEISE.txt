@@ -1,0 +1,32 @@
+Fensterdekorationen zu Retrosymbole, Stand 2026-12-30
+
+Status: Alle zehn Stile sind als KWin-Dekoration gebaut (Ordner
+kwin4_decoration_qml_retro*, GPL-2.0-or-later).
+Neun davon erzeugt quelle/stile.py aus quelle/gemeinsam; Keramik ist eigenständig.
+Die Formen sind nach den Zeichenregeln der alten KWin-Clients neu gezeichnet.
+Es wurden keine Originalgrafiken und kein Originalcode übernommen.
+Symbole in den Bildern: Retrosymbole (LGPL-3.0-or-later).
+
+Gelesene Quellen
+  KDE 3.5: https://github.com/iegor/kdebase (kwin/clients)
+           https://github.com/iegor/kdeartwork (kwin-styles)
+  KDE 2.2: https://github.com/sandsmark/kde2-kdebase (kwin/clients)
+
+Lizenz der Originale laut kwin/LICENSE: bis KDE 3.1 MIT-artig, ab KDE 3.2 GPL.
+
+Stil           Urheber (laut Dateikopf)                        Lizenz im gelesenen Dateikopf
+B II           Karol Szwed, Luciano Montanaro (Anpassungen)    kein Lizenztext
+Keramik        Fredrik Höglund, 2002                           GPL-2.0-or-later
+Plastik        Sandro Giessl, 2003-2005                        GPL-2.0-or-later
+Modern System  Daniel M. Duley                                 kein Lizenztext
+Quartz         Karol Szwed, 2001; Sandro Giessl, 2005          kein Lizenztext
+Laptop         Luciano Montanaro, 2003; Sandro Giessl, 2005    kein Lizenztext
+KStep          nicht genannt                                   kein Lizenztext
+OpenLook       Luciano Montanaro, 2003 (Portierung)            MIT-artig
+RISC OS        Rik Hemsley, 2000                               GPL-2.0-or-later
+Glow           Henning Burchardt, 2001                         GPL-2.0-or-later
+
+Reiterverbund in B II (quelle/b2-verbund.qml): eigener Code, nichts übernommen.
+Vorbild: B II verschob die Reiter gleich großer, übereinanderliegender Fenster;
+KWin konnte in KDE SC 4 Fenster als Reiter gruppieren, seit Plasma 5 nicht mehr.
+Nutzt KWins Skriptschnittstelle org.kde.kwin (geprüft mit KWin 6.8.4).

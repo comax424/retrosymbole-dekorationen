@@ -1,0 +1,10 @@
+{
+    "KPackageStructure": "KWin/Decoration",
+    "KPlugin": {
+        "Id": "kwin4_decoration_qml_retroplastik",
+        "Name": "Retro-Plastik",
+        "Description": "Nach KDE 3, KWin-Client Plastik von Sandro Giessl, passend zu Retrosymbole",
+        "Version": "0.1",
+        "License": "GPL-2.0-or-later"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "KPackageStructure": "KWin/Decoration",
+    "KPlugin": {
+        "Id": "kwin4_decoration_qml_retrokeramik",
+        "Name": "Retro-Keramik",
+        "Description": "Glasierte Titelleiste mit Titelblase nach Keramik aus KDE 3, passend zu Retrosymbole",
+        "Version": "0.1",
+        "License": "GPL-2.0-or-later"
+    }
+}
